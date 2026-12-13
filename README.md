@@ -64,12 +64,16 @@ This project was completed as part of the **Future Interns – Data Science & An
 - Marketing funnel analysis
 - Business insights and recommendations
 - Interactive dashboard development
+ ## Dashboard Preview
+
+![Marketing Dashboard](Marketing_Dashboard.png)
 
 ## Internship
 **Organization:** Future Interns  
 **Domain:** Data Science & Analytics  
 **Task:** Task 3 – Marketing Funnel & Conversion Performance Analysis  
 **Year:** 2026
+
 
 ---
 
