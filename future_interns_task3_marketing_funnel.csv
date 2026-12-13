@@ -1,0 +1,301 @@
+Date,Channel,Campaign,Visitors,Leads,Customers,Spend
+2026-01-01,Google Ads,Search - Product,146,39,14,137.06
+2026-01-01,Instagram,Story Promotion,335,51,8,215.7
+2026-01-01,Facebook,Retargeting,354,33,4,173.63
+2026-01-01,Email,Monthly Newsletter,386,132,16,29.08
+2026-01-01,Organic Search,SEO - Landing Page,140,38,1,14.48
+2026-01-02,Google Ads,Search - Product,343,85,18,255.34
+2026-01-02,Instagram,Reels Awareness,258,34,7,138.33
+2026-01-02,Facebook,Retargeting,168,24,3,91.36
+2026-01-02,Email,Product Offer,250,86,10,17.12
+2026-01-02,Organic Search,SEO - Blog,369,87,8,47.91
+2026-01-03,Google Ads,Search - Product,203,50,12,170.56
+2026-01-03,Instagram,Story Promotion,376,54,8,167.99
+2026-01-03,Facebook,Lead Generation,224,25,4,122.72
+2026-01-03,Email,Monthly Newsletter,130,40,3,11.07
+2026-01-03,Organic Search,SEO - Landing Page,157,43,2,15.24
+2026-01-04,Google Ads,Search - Brand,151,35,5,138.43
+2026-01-04,Instagram,Reels Awareness,268,49,10,139.25
+2026-01-04,Facebook,Lead Generation,407,46,11,210.97
+2026-01-04,Email,Monthly Newsletter,257,97,11,20.14
+2026-01-04,Organic Search,SEO - Blog,341,82,6,36.05
+2026-01-05,Google Ads,Search - Brand,336,71,19,315.13
+2026-01-05,Instagram,Story Promotion,267,40,3,146.5
+2026-01-05,Facebook,Lead Generation,176,18,1,87.44
+2026-01-05,Email,Monthly Newsletter,358,95,8,29.68
+2026-01-05,Organic Search,SEO - Blog,208,70,7,20.79
+2026-01-06,Google Ads,Search - Brand,202,51,11,167.5
+2026-01-06,Instagram,Reels Awareness,205,24,2,115.19
+2026-01-06,Facebook,Lead Generation,214,30,4,109.27
+2026-01-06,Email,Product Offer,339,112,16,24.19
+2026-01-06,Organic Search,SEO - Blog,190,46,5,25.61
+2026-01-07,Google Ads,Search - Brand,408,120,26,312.95
+2026-01-07,Instagram,Story Promotion,417,70,12,274.52
+2026-01-07,Facebook,Retargeting,165,24,6,91.66
+2026-01-07,Email,Product Offer,154,48,6,11.7
+2026-01-07,Organic Search,SEO - Blog,385,106,13,41.41
+2026-01-08,Google Ads,Search - Brand,129,18,2,114.01
+2026-01-08,Instagram,Story Promotion,335,54,12,219.02
+2026-01-08,Facebook,Retargeting,269,38,5,110.1
+2026-01-08,Email,Product Offer,125,38,5,10.32
+2026-01-08,Organic Search,SEO - Blog,245,70,3,34.43
+2026-01-09,Google Ads,Search - Brand,144,36,9,144.71
+2026-01-09,Instagram,Reels Awareness,276,45,7,180.11
+2026-01-09,Facebook,Retargeting,169,29,7,80.06
+2026-01-09,Email,Product Offer,310,98,13,27.74
+2026-01-09,Organic Search,SEO - Blog,258,81,6,29.4
+2026-01-10,Google Ads,Search - Brand,397,104,20,370.66
+2026-01-10,Instagram,Story Promotion,372,61,12,175.64
+2026-01-10,Facebook,Retargeting,177,21,2,99.27
+2026-01-10,Email,Monthly Newsletter,299,101,7,19.34
+2026-01-10,Organic Search,SEO - Blog,332,93,8,42.72
+2026-01-11,Google Ads,Search - Brand,360,87,24,348.98
+2026-01-11,Instagram,Reels Awareness,280,46,6,158.39
+2026-01-11,Facebook,Lead Generation,404,49,8,163.02
+2026-01-11,Email,Product Offer,147,39,2,13.38
+2026-01-11,Organic Search,SEO - Landing Page,360,102,8,43.45
+2026-01-12,Google Ads,Search - Product,410,105,25,315.94
+2026-01-12,Instagram,Reels Awareness,138,22,3,67.78
+2026-01-12,Facebook,Lead Generation,221,27,4,100.97
+2026-01-12,Email,Product Offer,174,53,8,13.81
+2026-01-12,Organic Search,SEO - Blog,351,97,9,47.25
+2026-01-13,Google Ads,Search - Product,285,65,16,213.41
+2026-01-13,Instagram,Story Promotion,299,30,6,137.82
+2026-01-13,Facebook,Retargeting,306,33,3,173.84
+2026-01-13,Email,Product Offer,170,54,3,14.23
+2026-01-13,Organic Search,SEO - Blog,170,38,4,22.84
+2026-01-14,Google Ads,Search - Brand,275,68,10,248.51
+2026-01-14,Instagram,Reels Awareness,338,52,11,168.84
+2026-01-14,Facebook,Lead Generation,358,52,6,201.82
+2026-01-14,Email,Monthly Newsletter,286,91,9,26.87
+2026-01-14,Organic Search,SEO - Landing Page,228,68,11,29.74
+2026-01-15,Google Ads,Search - Product,373,80,19,269.1
+2026-01-15,Instagram,Story Promotion,263,45,8,163.48
+2026-01-15,Facebook,Lead Generation,249,28,4,139.52
+2026-01-15,Email,Product Offer,341,97,13,24.92
+2026-01-15,Organic Search,SEO - Landing Page,353,83,8,44.9
+2026-01-16,Google Ads,Search - Brand,306,77,20,228.7
+2026-01-16,Instagram,Story Promotion,124,21,1,54.71
+2026-01-16,Facebook,Lead Generation,166,23,5,71.35
+2026-01-16,Email,Product Offer,206,58,9,18.27
+2026-01-16,Organic Search,SEO - Landing Page,373,110,6,38.04
+2026-01-17,Google Ads,Search - Product,329,90,22,245.31
+2026-01-17,Instagram,Reels Awareness,124,22,8,71.24
+2026-01-17,Facebook,Lead Generation,272,35,9,141.51
+2026-01-17,Email,Monthly Newsletter,243,78,14,19.12
+2026-01-17,Organic Search,SEO - Landing Page,282,67,4,34.9
+2026-01-18,Google Ads,Search - Product,281,64,13,236.38
+2026-01-18,Instagram,Reels Awareness,158,20,3,80.11
+2026-01-18,Facebook,Lead Generation,304,31,4,151.07
+2026-01-18,Email,Monthly Newsletter,300,91,9,21.37
+2026-01-18,Organic Search,SEO - Landing Page,148,40,3,17.27
+2026-01-19,Google Ads,Search - Product,278,69,17,272.82
+2026-01-19,Instagram,Story Promotion,158,25,4,97.32
+2026-01-19,Facebook,Lead Generation,193,30,5,78.41
+2026-01-19,Email,Monthly Newsletter,136,46,3,10.07
+2026-01-19,Organic Search,SEO - Landing Page,139,30,4,15.83
+2026-01-20,Google Ads,Search - Brand,332,72,15,333.95
+2026-01-20,Instagram,Story Promotion,142,26,4,83.96
+2026-01-20,Facebook,Retargeting,163,20,4,62.93
+2026-01-20,Email,Monthly Newsletter,322,115,8,29.23
+2026-01-20,Organic Search,SEO - Landing Page,396,109,16,40.71
+2026-01-21,Google Ads,Search - Brand,270,73,18,223.42
+2026-01-21,Instagram,Reels Awareness,263,44,11,118.3
+2026-01-21,Facebook,Lead Generation,309,42,8,147.92
+2026-01-21,Email,Monthly Newsletter,124,38,4,10.51
+2026-01-21,Organic Search,SEO - Landing Page,242,70,5,29.5
+2026-01-22,Google Ads,Search - Brand,384,103,26,372.36
+2026-01-22,Instagram,Story Promotion,230,47,11,118.43
+2026-01-22,Facebook,Lead Generation,294,35,5,164.68
+2026-01-22,Email,Product Offer,308,98,7,19.96
+2026-01-22,Organic Search,SEO - Landing Page,302,88,8,29.1
+2026-01-23,Google Ads,Search - Brand,244,71,20,175.39
+2026-01-23,Instagram,Story Promotion,272,50,5,166.2
+2026-01-23,Facebook,Lead Generation,408,61,11,219.5
+2026-01-23,Email,Product Offer,199,73,6,13.05
+2026-01-23,Organic Search,SEO - Blog,230,60,5,31.55
+2026-01-24,Google Ads,Search - Brand,253,56,16,229.81
+2026-01-24,Instagram,Reels Awareness,196,30,4,89.9
+2026-01-24,Facebook,Lead Generation,322,49,9,185.32
+2026-01-24,Email,Product Offer,376,106,15,30.04
+2026-01-24,Organic Search,SEO - Blog,223,68,4,21.6
+2026-01-25,Google Ads,Search - Brand,210,50,13,181.42
+2026-01-25,Instagram,Reels Awareness,414,63,11,249.77
+2026-01-25,Facebook,Retargeting,184,26,3,79.18
+2026-01-25,Email,Monthly Newsletter,209,61,5,17.13
+2026-01-25,Organic Search,SEO - Landing Page,195,59,4,28.03
+2026-01-26,Google Ads,Search - Product,296,78,18,211.53
+2026-01-26,Instagram,Story Promotion,248,50,8,111.08
+2026-01-26,Facebook,Retargeting,401,54,7,159.03
+2026-01-26,Email,Monthly Newsletter,415,143,9,28.04
+2026-01-26,Organic Search,SEO - Blog,310,75,4,34.25
+2026-01-27,Google Ads,Search - Brand,267,74,12,259.88
+2026-01-27,Instagram,Reels Awareness,168,27,5,86.23
+2026-01-27,Facebook,Lead Generation,243,34,4,115.7
+2026-01-27,Email,Product Offer,378,122,17,24.78
+2026-01-27,Organic Search,SEO - Blog,268,74,2,27.51
+2026-01-28,Google Ads,Search - Product,126,29,3,90.42
+2026-01-28,Instagram,Story Promotion,331,53,10,207.5
+2026-01-28,Facebook,Lead Generation,268,31,7,116.0
+2026-01-28,Email,Product Offer,194,66,12,14.66
+2026-01-28,Organic Search,SEO - Landing Page,340,89,8,36.17
+2026-01-29,Google Ads,Search - Brand,274,72,9,218.6
+2026-01-29,Instagram,Reels Awareness,235,34,7,141.58
+2026-01-29,Facebook,Lead Generation,367,49,10,153.11
+2026-01-29,Email,Product Offer,358,98,10,24.37
+2026-01-29,Organic Search,SEO - Landing Page,291,91,8,31.75
+2026-01-30,Google Ads,Search - Brand,336,72,17,324.01
+2026-01-30,Instagram,Reels Awareness,176,29,4,111.28
+2026-01-30,Facebook,Lead Generation,371,50,10,182.85
+2026-01-30,Email,Product Offer,200,54,7,16.13
+2026-01-30,Organic Search,SEO - Blog,248,59,4,31.93
+2026-01-31,Google Ads,Search - Brand,260,57,17,195.55
+2026-01-31,Instagram,Reels Awareness,222,39,9,133.39
+2026-01-31,Facebook,Retargeting,280,35,9,154.05
+2026-01-31,Email,Product Offer,378,120,14,24.47
+2026-01-31,Organic Search,SEO - Landing Page,183,50,6,21.03
+2026-02-01,Google Ads,Search - Brand,307,76,22,257.57
+2026-02-01,Instagram,Reels Awareness,140,21,3,65.64
+2026-02-01,Facebook,Lead Generation,219,31,4,124.25
+2026-02-01,Email,Monthly Newsletter,338,99,13,24.64
+2026-02-01,Organic Search,SEO - Blog,263,69,5,28.52
+2026-02-02,Google Ads,Search - Brand,158,38,7,148.53
+2026-02-02,Instagram,Story Promotion,210,41,13,136.43
+2026-02-02,Facebook,Lead Generation,296,38,7,119.18
+2026-02-02,Email,Product Offer,364,117,8,33.22
+2026-02-02,Organic Search,SEO - Landing Page,232,66,4,26.78
+2026-02-03,Google Ads,Search - Product,153,42,14,110.32
+2026-02-03,Instagram,Story Promotion,189,30,8,90.62
+2026-02-03,Facebook,Lead Generation,315,33,7,172.45
+2026-02-03,Email,Product Offer,292,94,7,20.98
+2026-02-03,Organic Search,SEO - Blog,208,67,7,25.14
+2026-02-04,Google Ads,Search - Brand,204,44,9,147.86
+2026-02-04,Instagram,Reels Awareness,227,47,13,108.05
+2026-02-04,Facebook,Retargeting,231,32,2,93.98
+2026-02-04,Email,Product Offer,167,54,5,12.83
+2026-02-04,Organic Search,SEO - Landing Page,278,67,7,36.58
+2026-02-05,Google Ads,Search - Brand,231,49,10,161.02
+2026-02-05,Instagram,Reels Awareness,399,58,10,231.65
+2026-02-05,Facebook,Lead Generation,346,42,4,142.98
+2026-02-05,Email,Product Offer,356,110,9,31.06
+2026-02-05,Organic Search,SEO - Blog,335,89,6,35.01
+2026-02-06,Google Ads,Search - Product,147,34,7,136.87
+2026-02-06,Instagram,Reels Awareness,238,42,7,111.31
+2026-02-06,Facebook,Lead Generation,368,48,7,155.29
+2026-02-06,Email,Product Offer,168,64,7,11.45
+2026-02-06,Organic Search,SEO - Blog,381,102,9,53.22
+2026-02-07,Google Ads,Search - Brand,342,98,19,305.29
+2026-02-07,Instagram,Reels Awareness,139,31,5,82.12
+2026-02-07,Facebook,Lead Generation,283,45,6,138.26
+2026-02-07,Email,Monthly Newsletter,331,97,8,30.85
+2026-02-07,Organic Search,SEO - Landing Page,406,112,9,43.66
+2026-02-08,Google Ads,Search - Product,301,76,17,246.64
+2026-02-08,Instagram,Reels Awareness,205,24,3,90.54
+2026-02-08,Facebook,Lead Generation,131,20,5,53.78
+2026-02-08,Email,Product Offer,329,102,20,23.08
+2026-02-08,Organic Search,SEO - Blog,403,111,13,57.66
+2026-02-09,Google Ads,Search - Brand,309,68,13,303.08
+2026-02-09,Instagram,Story Promotion,187,24,6,89.54
+2026-02-09,Facebook,Lead Generation,166,22,4,85.61
+2026-02-09,Email,Product Offer,358,127,15,34.1
+2026-02-09,Organic Search,SEO - Blog,216,64,2,27.71
+2026-02-10,Google Ads,Search - Brand,348,92,18,325.24
+2026-02-10,Instagram,Story Promotion,334,47,5,158.24
+2026-02-10,Facebook,Retargeting,212,20,1,81.43
+2026-02-10,Email,Monthly Newsletter,146,53,6,13.19
+2026-02-10,Organic Search,SEO - Blog,222,54,6,27.05
+2026-02-11,Google Ads,Search - Product,256,59,15,196.49
+2026-02-11,Instagram,Story Promotion,218,29,4,105.91
+2026-02-11,Facebook,Retargeting,314,42,5,131.15
+2026-02-11,Email,Product Offer,133,42,2,11.29
+2026-02-11,Organic Search,SEO - Blog,173,46,8,23.86
+2026-02-12,Google Ads,Search - Brand,256,59,11,238.03
+2026-02-12,Instagram,Story Promotion,121,20,5,72.15
+2026-02-12,Facebook,Lead Generation,259,29,5,112.39
+2026-02-12,Email,Monthly Newsletter,206,59,4,16.62
+2026-02-12,Organic Search,SEO - Blog,168,46,2,23.34
+2026-02-13,Google Ads,Search - Product,352,76,16,296.34
+2026-02-13,Instagram,Story Promotion,372,58,11,179.68
+2026-02-13,Facebook,Retargeting,210,23,2,88.99
+2026-02-13,Email,Monthly Newsletter,151,50,7,11.21
+2026-02-13,Organic Search,SEO - Blog,223,57,3,27.94
+2026-02-14,Google Ads,Search - Brand,245,47,7,175.55
+2026-02-14,Instagram,Reels Awareness,135,23,2,84.72
+2026-02-14,Facebook,Retargeting,408,63,19,160.13
+2026-02-14,Email,Monthly Newsletter,182,55,6,16.34
+2026-02-14,Organic Search,SEO - Blog,397,105,7,45.69
+2026-02-15,Google Ads,Search - Product,358,85,15,256.01
+2026-02-15,Instagram,Story Promotion,359,53,9,192.04
+2026-02-15,Facebook,Retargeting,360,57,9,161.0
+2026-02-15,Email,Monthly Newsletter,201,68,6,13.47
+2026-02-15,Organic Search,SEO - Blog,211,56,6,22.86
+2026-02-16,Google Ads,Search - Product,277,65,20,225.32
+2026-02-16,Instagram,Story Promotion,151,25,0,67.72
+2026-02-16,Facebook,Retargeting,400,48,10,219.04
+2026-02-16,Email,Monthly Newsletter,191,72,9,14.25
+2026-02-16,Organic Search,SEO - Landing Page,384,105,7,39.82
+2026-02-17,Google Ads,Search - Product,250,50,17,251.9
+2026-02-17,Instagram,Story Promotion,357,55,13,186.49
+2026-02-17,Facebook,Lead Generation,155,24,4,76.32
+2026-02-17,Email,Product Offer,311,90,8,24.06
+2026-02-17,Organic Search,SEO - Blog,158,45,6,15.35
+2026-02-18,Google Ads,Search - Product,402,98,18,364.71
+2026-02-18,Instagram,Reels Awareness,154,26,2,83.4
+2026-02-18,Facebook,Retargeting,408,57,7,183.63
+2026-02-18,Email,Monthly Newsletter,175,70,9,16.66
+2026-02-18,Organic Search,SEO - Blog,193,62,5,27.73
+2026-02-19,Google Ads,Search - Product,263,56,11,259.59
+2026-02-19,Instagram,Reels Awareness,236,46,5,106.95
+2026-02-19,Facebook,Retargeting,121,12,2,67.74
+2026-02-19,Email,Product Offer,381,126,8,36.2
+2026-02-19,Organic Search,SEO - Blog,206,56,8,20.71
+2026-02-20,Google Ads,Search - Product,322,91,26,232.86
+2026-02-20,Instagram,Story Promotion,396,70,11,208.35
+2026-02-20,Facebook,Lead Generation,154,14,3,72.33
+2026-02-20,Email,Product Offer,178,54,3,12.56
+2026-02-20,Organic Search,SEO - Landing Page,204,55,8,29.15
+2026-02-21,Google Ads,Search - Brand,132,31,3,98.52
+2026-02-21,Instagram,Story Promotion,164,33,6,94.75
+2026-02-21,Facebook,Lead Generation,358,55,12,202.69
+2026-02-21,Email,Monthly Newsletter,158,50,5,14.89
+2026-02-21,Organic Search,SEO - Blog,374,105,6,41.66
+2026-02-22,Google Ads,Search - Product,175,41,6,174.73
+2026-02-22,Instagram,Reels Awareness,348,52,9,192.03
+2026-02-22,Facebook,Lead Generation,401,43,4,199.64
+2026-02-22,Email,Monthly Newsletter,192,59,11,15.17
+2026-02-22,Organic Search,SEO - Landing Page,268,83,9,34.07
+2026-02-23,Google Ads,Search - Product,344,85,23,307.73
+2026-02-23,Instagram,Reels Awareness,210,29,7,98.46
+2026-02-23,Facebook,Lead Generation,236,43,4,133.94
+2026-02-23,Email,Monthly Newsletter,360,116,12,33.21
+2026-02-23,Organic Search,SEO - Landing Page,338,94,5,36.88
+2026-02-24,Google Ads,Search - Brand,194,44,11,136.53
+2026-02-24,Instagram,Reels Awareness,246,28,7,121.27
+2026-02-24,Facebook,Lead Generation,221,24,4,101.5
+2026-02-24,Email,Monthly Newsletter,335,109,9,22.84
+2026-02-24,Organic Search,SEO - Blog,124,36,2,16.45
+2026-02-25,Google Ads,Search - Product,137,41,9,96.94
+2026-02-25,Instagram,Reels Awareness,333,44,7,188.14
+2026-02-25,Facebook,Retargeting,349,27,3,187.15
+2026-02-25,Email,Product Offer,140,51,6,13.17
+2026-02-25,Organic Search,SEO - Blog,249,58,3,26.24
+2026-02-26,Google Ads,Search - Brand,344,100,26,313.61
+2026-02-26,Instagram,Reels Awareness,321,47,7,205.74
+2026-02-26,Facebook,Lead Generation,350,48,13,152.18
+2026-02-26,Email,Monthly Newsletter,121,31,4,10.73
+2026-02-26,Organic Search,SEO - Blog,293,89,1,36.16
+2026-02-27,Google Ads,Search - Product,229,54,12,218.78
+2026-02-27,Instagram,Reels Awareness,350,57,9,168.54
+2026-02-27,Facebook,Lead Generation,171,21,3,93.96
+2026-02-27,Email,Product Offer,277,93,14,19.91
+2026-02-27,Organic Search,SEO - Landing Page,417,114,9,44.05
+2026-02-28,Google Ads,Search - Brand,172,35,10,170.04
+2026-02-28,Instagram,Story Promotion,281,48,7,131.99
+2026-02-28,Facebook,Retargeting,127,15,1,69.41
+2026-02-28,Email,Monthly Newsletter,309,98,11,27.52
+2026-02-28,Organic Search,SEO - Blog,168,55,6,17.96
+2026-03-01,Google Ads,Search - Brand,276,78,18,259.0
+2026-03-01,Instagram,Reels Awareness,300,52,13,166.81
+2026-03-01,Facebook,Retargeting,415,60,8,199.43
+2026-03-01,Email,Product Offer,321,90,11,29.92
+2026-03-01,Organic Search,SEO - Blog,359,109,11,51.02
